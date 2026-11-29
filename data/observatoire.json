@@ -1,6 +1,6 @@
 {
- "date_maj": "2026-11-28",
- "date_france_travail": "2026-11-28",
+ "date_maj": "2026-11-29",
+ "date_france_travail": "2026-11-29",
  "depuis": "2026-09-22",
  "historique": [
   {
@@ -92,18 +92,25 @@
     "lba": 2
    },
    "cumul": 3534
+  },
+  {
+   "date": "2026-11-29",
+   "nouvelles": {
+    "partenaires": 22
+   },
+   "cumul": 3556
   }
  ],
  "tests": [
   {
    "test": "Chi² d'indépendance",
    "variables": "Origine de l'offre × type de contrat (CDI, CDD, alternance/stage)",
-   "n": 3091,
-   "statistique": "χ² = 122,9",
+   "n": 3112,
+   "statistique": "χ² = 122,3",
    "ddl": 2,
-   "p": 2.0617977608996753e-27,
+   "p": 2.834194145784721e-27,
    "effet": "V de Cramer = 0,20",
-   "effet_valeur": 0.199,
+   "effet_valeur": 0.198,
    "effet_niveau": "petit",
    "condition": "effectifs attendus ≥ 5 dans toutes les cases",
    "tableau": {
@@ -124,8 +131,8 @@
      ],
      [
       238,
-      238,
-      1662
+      241,
+      1680
      ]
     ]
    }
@@ -133,12 +140,12 @@
   {
    "test": "Chi² d'indépendance",
    "variables": "Source × télétravail",
-   "n": 3534,
-   "statistique": "χ² = 19,2",
+   "n": 3556,
+   "statistique": "χ² = 19,0",
    "ddl": 2,
-   "p": 6.766688650637269e-05,
+   "p": 7.454459594226763e-05,
    "effet": "V de Cramer = 0,07",
-   "effet_valeur": 0.074,
+   "effet_valeur": 0.073,
    "effet_niveau": "négligeable",
    "condition": "1 case(s) avec un effectif attendu < 5 : résultat à prendre avec prudence",
    "tableau": {
@@ -161,8 +168,8 @@
       11
      ],
      [
-      2272,
-      143
+      2292,
+      145
      ]
     ]
    }
@@ -170,29 +177,29 @@
   {
    "test": "ANOVA à un facteur",
    "variables": "Source × salaire annuel brut (sources avec au moins 15 salaires)",
-   "n": 1439,
-   "statistique": "F(1 ; 1437) = 179,6",
-   "ddl": "1 ; 1437",
-   "p": 1.1268753954035035e-38,
-   "effet": "êta² = 0,111",
-   "effet_valeur": 0.1111,
+   "n": 1448,
+   "statistique": "F(1 ; 1446) = 178,8",
+   "ddl": "1 ; 1446",
+   "p": 1.5858336000137383e-38,
+   "effet": "êta² = 0,110",
+   "effet_valeur": 0.11,
    "effet_niveau": "moyen",
-   "condition": "suppose des salaires proches de la loi normale dans chaque groupe (France Travail : 686, Sites partenaires : 753) : ce n'est pas le cas (asymétrie positive), d'où le test de Kruskal-Wallis en contrôle"
+   "condition": "suppose des salaires proches de la loi normale dans chaque groupe (France Travail : 686, Sites partenaires : 762) : ce n'est pas le cas (asymétrie positive), d'où le test de Kruskal-Wallis en contrôle"
   },
   {
    "test": "Kruskal-Wallis",
    "variables": "Source × salaire annuel brut (sources avec au moins 15 salaires)",
-   "n": 1439,
-   "statistique": "H = 216,7",
+   "n": 1448,
+   "statistique": "H = 217,6",
    "ddl": 1,
-   "p": 4.6915193981057595e-49,
-   "effet": "epsilon² = 0,151",
-   "effet_valeur": 0.1507,
+   "p": 3.0872170198773136e-49,
+   "effet": "epsilon² = 0,150",
+   "effet_valeur": 0.1503,
    "effet_niveau": "fort",
    "condition": "compare les rangs : ne suppose pas la normalité, adapté à des salaires asymétriques"
   }
  ],
- "doublons_probables": 873,
+ "doublons_probables": 885,
  "tranches_salaire": [
   0,
   5000,
@@ -218,31 +225,31 @@
  ],
  "perimetre": "Toutes les offres vues depuis le 2026-09-22 dans la zone suivie (les offres retirées restent comptées). 11 codes ROME du marketing, du digital et du commerce ; Île-de-France, Auvergne-Rhône-Alpes, Centre-Val de Loire, Occitanie, Loire-Atlantique, Nouvelle-Aquitaine et Hauts-de-France. Sources : France Travail, ses partenaires et La bonne alternance.",
  "global": {
-  "nb_offres": 3534,
-  "nouvelles": 141,
-  "actives": 2344,
-  "jour_nouvelles": "2026-11-28",
+  "nb_offres": 3556,
+  "nouvelles": 22,
+  "actives": 2304,
+  "jour_nouvelles": "2026-11-29",
   "salaires": {
    "min": 4800,
    "max": 167292,
    "mediane": 32000,
-   "moyenne": 35324,
-   "nb_renseignes": 1439,
-   "q1": 25644,
+   "moyenne": 35316,
+   "nb_renseignes": 1448,
+   "q1": 25773,
    "q3": 42500,
-   "ecart_type": 14853,
-   "asymetrie": 1.96,
-   "aplatissement": 8.52,
+   "ecart_type": 14814,
+   "asymetrie": 1.97,
+   "aplatissement": 8.58,
    "histogramme": [
     2,
     8,
     19,
     101,
     191,
-    279,
-    260,
-    160,
-    74,
+    281,
+    262,
+    163,
+    76,
     134,
     70,
     50,
@@ -258,20 +265,20 @@
    ]
   },
   "contrats": {
-   "CDI": 2325,
-   "CDD": 482,
+   "CDI": 2343,
+   "CDD": 485,
    "Alternance/Stage": 341,
-   "Autre": 386
+   "Autre": 387
   },
   "contrats_publies": true,
   "teletravail": {
-   "nb": 238,
-   "part": 0.0673
+   "nb": 240,
+   "part": 0.0675
   },
   "top_postes": [
    {
     "intitule": "Responsable de magasin de détail",
-    "nb": 114,
+    "nb": 117,
     "salaire_median": 35000,
     "source": "partenaires",
     "site": "Meteojob"
@@ -326,6 +333,13 @@
     "site": "Indeed"
    },
    {
+    "intitule": "Gérant de magasin",
+    "nb": 39,
+    "salaire_median": 30000,
+    "source": "partenaires",
+    "site": "Meteojob"
+   },
+   {
     "intitule": "Directeur / directrice strategie et developpement de franchise",
     "nb": 39,
     "salaire_median": null,
@@ -340,13 +354,6 @@
     "site": "Distrijob"
    },
    {
-    "intitule": "Gérant de magasin",
-    "nb": 37,
-    "salaire_median": 28750,
-    "source": "partenaires",
-    "site": "Meteojob"
-   },
-   {
     "intitule": "Agent commercial indépendant",
     "nb": 26,
     "salaire_median": null,
@@ -354,18 +361,18 @@
     "site": "France Travail"
    },
    {
+    "intitule": "Responsable de boutique",
+    "nb": 25,
+    "salaire_median": 28800,
+    "source": "partenaires",
+    "site": "Meteojob"
+   },
+   {
     "intitule": "Directeur agence - Franchise Camif Habitat",
     "nb": 25,
     "salaire_median": null,
     "source": "partenaires",
     "site": "We Recruit"
-   },
-   {
-    "intitule": "Responsable de boutique",
-    "nb": 24,
-    "salaire_median": 28800,
-    "source": "partenaires",
-    "site": "Meteojob"
    },
    {
     "intitule": "Manager de magasin",
@@ -379,9 +386,9 @@
  "sources": {
   "france_travail": {
    "nb_offres": 1062,
-   "nouvelles": 21,
-   "actives": 703,
-   "jour_nouvelles": "2026-11-28",
+   "nouvelles": 0,
+   "actives": 686,
+   "jour_nouvelles": "2026-11-29",
    "salaires": {
     "min": 10800,
     "max": 125000,
@@ -539,31 +546,31 @@
    "description": "Offres déposées directement sur francetravail.fr"
   },
   "partenaires": {
-   "nb_offres": 2415,
-   "nouvelles": 118,
-   "actives": 1591,
-   "jour_nouvelles": "2026-11-28",
+   "nb_offres": 2437,
+   "nouvelles": 22,
+   "actives": 1569,
+   "jour_nouvelles": "2026-11-29",
    "salaires": {
     "min": 4800,
     "max": 167292,
     "mediane": 36000,
-    "moyenne": 40048,
-    "nb_renseignes": 753,
-    "q1": 29346,
+    "moyenne": 39977,
+    "nb_renseignes": 762,
+    "q1": 29360,
     "q3": 48500,
-    "ecart_type": 16287,
-    "asymetrie": 1.71,
-    "aplatissement": 7.69,
+    "ecart_type": 16215,
+    "asymetrie": 1.72,
+    "aplatissement": 7.79,
     "histogramme": [
      2,
      8,
      11,
      13,
      49,
-     112,
-     128,
-     103,
-     49,
+     114,
+     130,
+     106,
+     51,
      113,
      54,
      36,
@@ -579,20 +586,20 @@
     ]
    },
    "contrats": {
-    "CDI": 1662,
-    "CDD": 238,
+    "CDI": 1680,
+    "CDD": 241,
     "Alternance/Stage": 238,
-    "Autre": 277
+    "Autre": 278
    },
    "contrats_publies": true,
    "teletravail": {
-    "nb": 143,
-    "part": 0.0592
+    "nb": 145,
+    "part": 0.0595
    },
    "top_postes": [
     {
      "intitule": "Responsable de magasin de détail",
-     "nb": 114,
+     "nb": 117,
      "salaire_median": 35000,
      "source": "partenaires",
      "site": "Meteojob"
@@ -640,6 +647,13 @@
      "site": "Indeed"
     },
     {
+     "intitule": "Gérant de magasin",
+     "nb": 39,
+     "salaire_median": 30000,
+     "source": "partenaires",
+     "site": "Meteojob"
+    },
+    {
      "intitule": "Directeur / directrice strategie et developpement de franchise",
      "nb": 39,
      "salaire_median": null,
@@ -654,9 +668,9 @@
      "site": "Distrijob"
     },
     {
-     "intitule": "Gérant de magasin",
-     "nb": 37,
-     "salaire_median": 28750,
+     "intitule": "Responsable de boutique",
+     "nb": 25,
+     "salaire_median": 28800,
      "source": "partenaires",
      "site": "Meteojob"
     },
@@ -666,13 +680,6 @@
      "salaire_median": null,
      "source": "partenaires",
      "site": "We Recruit"
-    },
-    {
-     "intitule": "Responsable de boutique",
-     "nb": 24,
-     "salaire_median": 28800,
-     "source": "partenaires",
-     "site": "Meteojob"
     },
     {
      "intitule": "Manager de magasin",
@@ -701,11 +708,11 @@
    "sites": [
     {
      "nom": "Meteojob",
-     "nb": 649
+     "nb": 657
     },
     {
      "nom": "DirectEmploi",
-     "nb": 333
+     "nb": 334
     },
     {
      "nom": "Beetween",
@@ -713,7 +720,7 @@
     },
     {
      "nom": "Distrijob",
-     "nb": 185
+     "nb": 186
     },
     {
      "nom": "PMEJob",
@@ -729,15 +736,15 @@
     },
     {
      "nom": "Indeed",
-     "nb": 73
+     "nb": 74
+    },
+    {
+     "nom": "TalentPlug",
+     "nb": 63
     },
     {
      "nom": "Grp Blachere",
      "nb": 63
-    },
-    {
-     "nom": "TalentPlug",
-     "nb": 60
     },
     {
      "nom": "Handicap Job",
@@ -745,15 +752,15 @@
     },
     {
      "nom": "Broadbean",
-     "nb": 43
+     "nb": 44
     }
    ]
   },
   "lba": {
    "nb_offres": 57,
-   "nouvelles": 2,
-   "actives": 50,
-   "jour_nouvelles": "2026-11-28",
+   "nouvelles": 0,
+   "actives": 49,
+   "jour_nouvelles": "2026-11-29",
    "salaires": {
     "min": null,
     "max": null,
@@ -909,7 +916,7 @@
    ],
    "libelle": "La bonne alternance",
    "description": "Offres en alternance, hors France Travail",
-   "date_collecte": "2026-11-28",
+   "date_collecte": "2026-11-29",
    "credit": {
     "texte": "Offres fournies par La bonne alternance",
     "url": "https://labonnealternance.apprentissage.beta.gouv.fr"
