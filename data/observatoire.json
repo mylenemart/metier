@@ -1,6 +1,6 @@
 {
- "date_maj": "2026-11-30",
- "date_france_travail": "2026-11-30",
+ "date_maj": "2026-12-01",
+ "date_france_travail": "2026-12-01",
  "depuis": "2026-09-22",
  "historique": [
   {
@@ -108,18 +108,27 @@
     "lba": 1
    },
    "cumul": 3614
+  },
+  {
+   "date": "2026-12-01",
+   "nouvelles": {
+    "france_travail": 36,
+    "partenaires": 116,
+    "lba": 7
+   },
+   "cumul": 3773
   }
  ],
  "tests": [
   {
    "test": "Chi² d'indépendance",
    "variables": "Origine de l'offre × type de contrat (CDI, CDD, alternance/stage)",
-   "n": 3164,
-   "statistique": "χ² = 120,7",
+   "n": 3307,
+   "statistique": "χ² = 117,1",
    "ddl": 2,
-   "p": 6.0896328679131005e-27,
-   "effet": "V de Cramer = 0,20",
-   "effet_valeur": 0.195,
+   "p": 3.777742793245134e-26,
+   "effet": "V de Cramer = 0,19",
+   "effet_valeur": 0.188,
    "effet_niveau": "petit",
    "condition": "effectifs attendus ≥ 5 dans toutes les cases",
    "tableau": {
@@ -134,14 +143,14 @@
     ],
     "valeurs": [
      [
-      48,
-      250,
-      696
+      54,
+      254,
+      720
      ],
      [
-      238,
-      241,
-      1691
+      242,
+      250,
+      1787
      ]
     ]
    }
@@ -149,12 +158,12 @@
   {
    "test": "Chi² d'indépendance",
    "variables": "Source × télétravail",
-   "n": 3614,
-   "statistique": "χ² = 18,2",
+   "n": 3773,
+   "statistique": "χ² = 17,3",
    "ddl": 2,
-   "p": 0.00011260986383248432,
+   "p": 0.00017894451464474278,
    "effet": "V de Cramer = 0,07",
-   "effet_valeur": 0.071,
+   "effet_valeur": 0.068,
    "effet_niveau": "négligeable",
    "condition": "1 case(s) avec un effectif attendu < 5 : résultat à prendre avec prudence",
    "tableau": {
@@ -169,16 +178,16 @@
     ],
     "valeurs": [
      [
-      1020,
-      85
+      1052,
+      89
      ],
      [
-      47,
-      11
+      53,
+      12
      ],
      [
-      2306,
-      145
+      2409,
+      158
      ]
     ]
    }
@@ -186,29 +195,29 @@
   {
    "test": "ANOVA à un facteur",
    "variables": "Source × salaire annuel brut (sources avec au moins 15 salaires)",
-   "n": 1480,
-   "statistique": "F(1 ; 1478) = 176,5",
-   "ddl": "1 ; 1478",
-   "p": 3.881949073047721e-38,
-   "effet": "êta² = 0,107",
-   "effet_valeur": 0.1067,
+   "n": 1549,
+   "statistique": "F(1 ; 1547) = 183,0",
+   "ddl": "1 ; 1547",
+   "p": 1.681120753916575e-39,
+   "effet": "êta² = 0,106",
+   "effet_valeur": 0.1058,
    "effet_niveau": "moyen",
-   "condition": "suppose des salaires proches de la loi normale dans chaque groupe (France Travail : 718, Sites partenaires : 762) : ce n'est pas le cas (asymétrie positive), d'où le test de Kruskal-Wallis en contrôle"
+   "condition": "suppose des salaires proches de la loi normale dans chaque groupe (France Travail : 742, Sites partenaires : 807) : ce n'est pas le cas (asymétrie positive), d'où le test de Kruskal-Wallis en contrôle"
   },
   {
    "test": "Kruskal-Wallis",
    "variables": "Source × salaire annuel brut (sources avec au moins 15 salaires)",
-   "n": 1480,
-   "statistique": "H = 214,1",
+   "n": 1549,
+   "statistique": "H = 225,0",
    "ddl": 1,
-   "p": 1.7914514958061283e-48,
+   "p": 7.264963758608411e-51,
    "effet": "epsilon² = 0,145",
-   "effet_valeur": 0.1447,
+   "effet_valeur": 0.1454,
    "effet_niveau": "fort",
    "condition": "compare les rangs : ne suppose pas la normalité, adapté à des salaires asymétriques"
   }
  ],
- "doublons_probables": 907,
+ "doublons_probables": 967,
  "tranches_salaire": [
   0,
   5000,
@@ -234,60 +243,60 @@
  ],
  "perimetre": "Toutes les offres vues depuis le 2026-09-22 dans la zone suivie (les offres retirées restent comptées). 11 codes ROME du marketing, du digital et du commerce ; Île-de-France, Auvergne-Rhône-Alpes, Centre-Val de Loire, Occitanie, Loire-Atlantique, Nouvelle-Aquitaine et Hauts-de-France. Sources : France Travail, ses partenaires et La bonne alternance.",
  "global": {
-  "nb_offres": 3614,
-  "nouvelles": 58,
-  "actives": 2296,
-  "jour_nouvelles": "2026-11-30",
+  "nb_offres": 3773,
+  "nouvelles": 159,
+  "actives": 2267,
+  "jour_nouvelles": "2026-12-01",
   "salaires": {
    "min": 4800,
    "max": 167292,
-   "mediane": 32000,
-   "moyenne": 35298,
-   "nb_renseignes": 1480,
-   "q1": 25773,
+   "mediane": 32001,
+   "moyenne": 35565,
+   "nb_renseignes": 1549,
+   "q1": 25800,
    "q3": 42500,
-   "ecart_type": 14761,
-   "asymetrie": 1.96,
-   "aplatissement": 8.52,
+   "ecart_type": 15226,
+   "asymetrie": 2.1,
+   "aplatissement": 9.16,
    "histogramme": [
     2,
     8,
     19,
-    101,
-    198,
-    289,
-    268,
-    165,
-    77,
-    135,
-    73,
-    53,
+    97,
+    213,
+    303,
+    275,
+    175,
+    85,
+    139,
+    78,
+    55,
     29,
     12,
-    19,
+    21,
     14,
-    6,
-    0,
+    9,
+    1,
     5,
     2,
-    5
+    7
    ]
   },
   "contrats": {
-   "CDI": 2387,
-   "CDD": 491,
-   "Alternance/Stage": 344,
-   "Autre": 392
+   "CDI": 2507,
+   "CDD": 504,
+   "Alternance/Stage": 361,
+   "Autre": 401
   },
   "contrats_publies": true,
   "teletravail": {
-   "nb": 241,
-   "part": 0.0667
+   "nb": 259,
+   "part": 0.0686
   },
   "top_postes": [
    {
     "intitule": "Responsable de magasin de détail",
-    "nb": 117,
+    "nb": 124,
     "salaire_median": 35000,
     "source": "partenaires",
     "site": "Meteojob"
@@ -300,32 +309,39 @@
     "site": "Meteojob"
    },
    {
-    "intitule": "Responsable de Magasin",
-    "nb": 58,
-    "salaire_median": 30900,
-    "source": "partenaires",
-    "site": "Beetween"
-   },
-   {
     "intitule": "Directeur / Directrice de magasin de détail",
-    "nb": 51,
+    "nb": 61,
     "salaire_median": 36000,
     "source": "partenaires",
     "site": "Meteojob"
    },
    {
+    "intitule": "Responsable de Magasin",
+    "nb": 59,
+    "salaire_median": 30900,
+    "source": "partenaires",
+    "site": "Beetween"
+   },
+   {
     "intitule": "Responsable commercial cabinet de recrutement",
-    "nb": 50,
+    "nb": 51,
     "salaire_median": 32700,
     "source": "partenaires",
     "site": "Meteojob"
    },
    {
     "intitule": "Responsable de magasin",
-    "nb": 45,
-    "salaire_median": 32000,
+    "nb": 47,
+    "salaire_median": 32892,
     "source": "france_travail",
     "site": "France Travail"
+   },
+   {
+    "intitule": "Gérant de magasin",
+    "nb": 43,
+    "salaire_median": 30000,
+    "source": "partenaires",
+    "site": "Meteojob"
    },
    {
     "intitule": "Gérant de magasin franchisé",
@@ -335,15 +351,8 @@
     "site": "Meteojob"
    },
    {
-    "intitule": "Gérant de magasin",
-    "nb": 42,
-    "salaire_median": 30000,
-    "source": "partenaires",
-    "site": "Meteojob"
-   },
-   {
     "intitule": "Responsable adjoint de magasin",
-    "nb": 41,
+    "nb": 42,
     "salaire_median": 35000,
     "source": "partenaires",
     "site": "Indeed"
@@ -363,6 +372,20 @@
     "site": "Distrijob"
    },
    {
+    "intitule": "Responsable commercial / commerciale",
+    "nb": 28,
+    "salaire_median": 57000,
+    "source": "partenaires",
+    "site": "Uptoo"
+   },
+   {
+    "intitule": "Responsable de boutique",
+    "nb": 27,
+    "salaire_median": 30600,
+    "source": "partenaires",
+    "site": "Meteojob"
+   },
+   {
     "intitule": "Agent commercial indépendant",
     "nb": 26,
     "salaire_median": null,
@@ -370,58 +393,44 @@
     "site": "France Travail"
    },
    {
-    "intitule": "Responsable de boutique",
-    "nb": 25,
-    "salaire_median": 28800,
-    "source": "partenaires",
-    "site": "Meteojob"
-   },
-   {
     "intitule": "Directeur agence - Franchise Camif Habitat",
     "nb": 25,
     "salaire_median": null,
     "source": "partenaires",
     "site": "We Recruit"
-   },
-   {
-    "intitule": "Commercial",
-    "nb": 23,
-    "salaire_median": 48500,
-    "source": "partenaires",
-    "site": "Beetween"
    }
   ]
  },
  "sources": {
   "france_travail": {
-   "nb_offres": 1105,
-   "nouvelles": 43,
-   "actives": 700,
-   "jour_nouvelles": "2026-11-30",
+   "nb_offres": 1141,
+   "nouvelles": 36,
+   "actives": 695,
+   "jour_nouvelles": "2026-12-01",
    "salaires": {
     "min": 10800,
     "max": 125000,
     "mediane": 27600,
-    "moyenne": 30332,
-    "nb_renseignes": 718,
-    "q1": 23114,
+    "moyenne": 30402,
+    "nb_renseignes": 742,
+    "q1": 23158,
     "q3": 33500,
-    "ecart_type": 11067,
-    "asymetrie": 2.31,
-    "aplatissement": 10.2,
+    "ecart_type": 11061,
+    "asymetrie": 2.25,
+    "aplatissement": 9.83,
     "histogramme": [
      0,
      0,
      8,
-     88,
-     149,
-     175,
-     138,
+     85,
+     160,
+     180,
+     142,
      59,
-     26,
-     22,
-     19,
-     17,
+     29,
+     23,
+     21,
+     18,
      9,
      1,
      2,
@@ -434,21 +443,21 @@
     ]
    },
    "contrats": {
-    "CDI": 696,
-    "CDD": 250,
-    "Alternance/Stage": 48,
-    "Autre": 111
+    "CDI": 720,
+    "CDD": 254,
+    "Alternance/Stage": 54,
+    "Autre": 113
    },
    "contrats_publies": true,
    "teletravail": {
-    "nb": 85,
-    "part": 0.0769
+    "nb": 89,
+    "part": 0.078
    },
    "top_postes": [
     {
      "intitule": "Responsable de magasin",
-     "nb": 45,
-     "salaire_median": 32000,
+     "nb": 47,
+     "salaire_median": 32892,
      "source": "france_travail",
      "site": "France Travail"
     },
@@ -468,8 +477,15 @@
     },
     {
      "intitule": "Chargé de clientèle",
-     "nb": 17,
+     "nb": 18,
      "salaire_median": 25800,
+     "source": "france_travail",
+     "site": "France Travail"
+    },
+    {
+     "intitule": "Chef d'entreprise franchisé",
+     "nb": 17,
+     "salaire_median": null,
      "source": "france_travail",
      "site": "France Travail"
     },
@@ -484,13 +500,6 @@
      "intitule": "Responsable magasin",
      "nb": 15,
      "salaire_median": 27600,
-     "source": "france_travail",
-     "site": "France Travail"
-    },
-    {
-     "intitule": "Chef d'entreprise franchisé",
-     "nb": 15,
-     "salaire_median": null,
      "source": "france_travail",
      "site": "France Travail"
     },
@@ -516,6 +525,13 @@
      "site": "France Travail"
     },
     {
+     "intitule": "Business Developer",
+     "nb": 11,
+     "salaire_median": 38750,
+     "source": "france_travail",
+     "site": "France Travail"
+    },
+    {
      "intitule": "Chargé de Relation Client",
      "nb": 10,
      "salaire_median": 23670,
@@ -523,16 +539,16 @@
      "site": "France Travail"
     },
     {
-     "intitule": "Business Developer",
+     "intitule": "Adjoint / Adjointe responsable de magasin de détail",
      "nb": 10,
-     "salaire_median": 38750,
+     "salaire_median": 27240,
      "source": "france_travail",
      "site": "France Travail"
     },
     {
-     "intitule": "Adjoint / Adjointe responsable de magasin de détail",
+     "intitule": "Responsable Adjoint",
      "nb": 9,
-     "salaire_median": 27240,
+     "salaire_median": 24875,
      "source": "france_travail",
      "site": "France Travail"
     },
@@ -542,73 +558,66 @@
      "salaire_median": 20248,
      "source": "france_travail",
      "site": "France Travail"
-    },
-    {
-     "intitule": "Responsable de boutique",
-     "nb": 8,
-     "salaire_median": 27852,
-     "source": "france_travail",
-     "site": "France Travail"
     }
    ],
    "libelle": "France Travail",
    "description": "Offres déposées directement sur francetravail.fr"
   },
   "partenaires": {
-   "nb_offres": 2451,
-   "nouvelles": 14,
-   "actives": 1549,
-   "jour_nouvelles": "2026-11-30",
+   "nb_offres": 2567,
+   "nouvelles": 116,
+   "actives": 1524,
+   "jour_nouvelles": "2026-12-01",
    "salaires": {
     "min": 4800,
     "max": 167292,
     "mediane": 36000,
-    "moyenne": 39977,
-    "nb_renseignes": 762,
-    "q1": 29360,
+    "moyenne": 40312,
+    "nb_renseignes": 807,
+    "q1": 29303,
     "q3": 48500,
-    "ecart_type": 16215,
-    "asymetrie": 1.72,
-    "aplatissement": 7.79,
+    "ecart_type": 16901,
+    "asymetrie": 1.89,
+    "aplatissement": 8.11,
     "histogramme": [
      2,
      8,
      11,
-     13,
-     49,
-     114,
-     130,
-     106,
-     51,
-     113,
-     54,
-     36,
+     12,
+     53,
+     123,
+     133,
+     116,
+     56,
+     116,
+     57,
+     37,
      20,
      11,
-     17,
+     19,
      12,
-     5,
-     0,
+     8,
+     1,
      4,
      2,
-     4
+     6
     ]
    },
    "contrats": {
-    "CDI": 1691,
-    "CDD": 241,
-    "Alternance/Stage": 238,
-    "Autre": 281
+    "CDI": 1787,
+    "CDD": 250,
+    "Alternance/Stage": 242,
+    "Autre": 288
    },
    "contrats_publies": true,
    "teletravail": {
-    "nb": 145,
-    "part": 0.0592
+    "nb": 158,
+    "part": 0.0616
    },
    "top_postes": [
     {
      "intitule": "Responsable de magasin de détail",
-     "nb": 117,
+     "nb": 124,
      "salaire_median": 35000,
      "source": "partenaires",
      "site": "Meteojob"
@@ -621,23 +630,30 @@
      "site": "Meteojob"
     },
     {
-     "intitule": "Responsable de Magasin",
-     "nb": 58,
-     "salaire_median": 30900,
-     "source": "partenaires",
-     "site": "Beetween"
-    },
-    {
      "intitule": "Directeur / Directrice de magasin de détail",
-     "nb": 51,
+     "nb": 61,
      "salaire_median": 36000,
      "source": "partenaires",
      "site": "Meteojob"
     },
     {
+     "intitule": "Responsable de Magasin",
+     "nb": 59,
+     "salaire_median": 30900,
+     "source": "partenaires",
+     "site": "Beetween"
+    },
+    {
      "intitule": "Responsable commercial cabinet de recrutement",
-     "nb": 50,
+     "nb": 51,
      "salaire_median": 32700,
+     "source": "partenaires",
+     "site": "Meteojob"
+    },
+    {
+     "intitule": "Gérant de magasin",
+     "nb": 43,
+     "salaire_median": 30000,
      "source": "partenaires",
      "site": "Meteojob"
     },
@@ -649,15 +665,8 @@
      "site": "Meteojob"
     },
     {
-     "intitule": "Gérant de magasin",
-     "nb": 42,
-     "salaire_median": 30000,
-     "source": "partenaires",
-     "site": "Meteojob"
-    },
-    {
      "intitule": "Responsable adjoint de magasin",
-     "nb": 41,
+     "nb": 42,
      "salaire_median": 35000,
      "source": "partenaires",
      "site": "Indeed"
@@ -677,9 +686,16 @@
      "site": "Distrijob"
     },
     {
+     "intitule": "Responsable commercial / commerciale",
+     "nb": 28,
+     "salaire_median": 57000,
+     "source": "partenaires",
+     "site": "Uptoo"
+    },
+    {
      "intitule": "Responsable de boutique",
-     "nb": 25,
-     "salaire_median": 28800,
+     "nb": 27,
+     "salaire_median": 30600,
      "source": "partenaires",
      "site": "Meteojob"
     },
@@ -692,10 +708,10 @@
     },
     {
      "intitule": "Commercial",
-     "nb": 23,
+     "nb": 24,
      "salaire_median": 48500,
      "source": "partenaires",
-     "site": "Beetween"
+     "site": "Indeed"
     },
     {
      "intitule": "Manager de magasin",
@@ -703,13 +719,6 @@
      "salaire_median": null,
      "source": "partenaires",
      "site": "DirectEmploi"
-    },
-    {
-     "intitule": "Responsable commercial / commerciale",
-     "nb": 23,
-     "salaire_median": 50000,
-     "source": "partenaires",
-     "site": "Uptoo"
     }
    ],
    "libelle": "Sites partenaires",
@@ -717,43 +726,43 @@
    "sites": [
     {
      "nom": "Meteojob",
-     "nb": 660
+     "nb": 693
     },
     {
      "nom": "DirectEmploi",
-     "nb": 334
+     "nb": 359
     },
     {
      "nom": "Beetween",
-     "nb": 212
+     "nb": 214
     },
     {
      "nom": "Distrijob",
-     "nb": 188
+     "nb": 193
     },
     {
      "nom": "PMEJob",
-     "nb": 143
+     "nb": 145
     },
     {
      "nom": "Xtramile",
-     "nb": 94
+     "nb": 99
     },
     {
      "nom": "We Recruit",
-     "nb": 82
+     "nb": 85
     },
     {
      "nom": "Indeed",
-     "nb": 78
+     "nb": 84
     },
     {
      "nom": "TalentPlug",
-     "nb": 63
+     "nb": 70
     },
     {
      "nom": "Grp Blachere",
-     "nb": 63
+     "nb": 64
     },
     {
      "nom": "Handicap Job",
@@ -761,15 +770,15 @@
     },
     {
      "nom": "Broadbean",
-     "nb": 44
+     "nb": 47
     }
    ]
   },
   "lba": {
-   "nb_offres": 58,
-   "nouvelles": 1,
-   "actives": 47,
-   "jour_nouvelles": "2026-11-30",
+   "nb_offres": 65,
+   "nouvelles": 7,
+   "actives": 48,
+   "jour_nouvelles": "2026-12-01",
    "salaires": {
     "min": null,
     "max": null,
@@ -808,13 +817,13 @@
    "contrats": {
     "CDI": 0,
     "CDD": 0,
-    "Alternance/Stage": 58,
+    "Alternance/Stage": 65,
     "Autre": 0
    },
    "contrats_publies": true,
    "teletravail": {
-    "nb": 11,
-    "part": 0.1897
+    "nb": 12,
+    "part": 0.1846
    },
    "top_postes": [
     {
@@ -832,7 +841,21 @@
      "site": "La bonne alternance"
     },
     {
+     "intitule": "Apprentissage - Master 1 - Business Developer Efficience",
+     "nb": 2,
+     "salaire_median": null,
+     "source": "lba",
+     "site": "La bonne alternance"
+    },
+    {
      "intitule": "Assistant Chef de Projet E-Commerce en Alternance",
+     "nb": 2,
+     "salaire_median": null,
+     "source": "lba",
+     "site": "La bonne alternance"
+    },
+    {
+     "intitule": "Chargé.e d’acquisition et growth marketing B2B (alternance)",
      "nb": 2,
      "salaire_median": null,
      "source": "lba",
@@ -907,25 +930,11 @@
      "salaire_median": null,
      "source": "lba",
      "site": "La bonne alternance"
-    },
-    {
-     "intitule": "Business Developer - Ingénieur d'Affaires -Alternance",
-     "nb": 1,
-     "salaire_median": null,
-     "source": "lba",
-     "site": "La bonne alternance"
-    },
-    {
-     "intitule": "Manager de Magasin",
-     "nb": 1,
-     "salaire_median": null,
-     "source": "lba",
-     "site": "La bonne alternance"
     }
    ],
    "libelle": "La bonne alternance",
    "description": "Offres en alternance, hors France Travail",
-   "date_collecte": "2026-11-30",
+   "date_collecte": "2026-12-01",
    "credit": {
     "texte": "Offres fournies par La bonne alternance",
     "url": "https://labonnealternance.apprentissage.beta.gouv.fr"
